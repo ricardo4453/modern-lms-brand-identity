@@ -1,0 +1,38 @@
+Nodiq — Colour palette
+========================================
+
+Path Indigo (primary)
+  HEX  #1E3A8A
+  RGB  30, 58, 138
+  CMYK 78, 58, 0, 46  (approx. - confirm with printer)
+  Use  Symbol, headings, primary buttons
+
+Spark Teal (accent)
+  HEX  #14B8A6
+  RGB  20, 184, 166
+  CMYK 89, 0, 10, 28  (approx. - confirm with printer)
+  Use  Goal node, highlights, progress
+
+Glow Teal (accent_dark)
+  HEX  #2DD4BF
+  RGB  45, 212, 191
+  CMYK 79, 0, 10, 17  (approx. - confirm with printer)
+  Use  Accent on dark backgrounds
+
+Night Ink (ink)
+  HEX  #0F172A
+  RGB  15, 23, 42
+  CMYK 64, 45, 0, 84  (approx. - confirm with printer)
+  Use  Wordmark, body text, dark surfaces
+
+Mist (light)
+  HEX  #E0E7FF
+  RGB  224, 231, 255
+  CMYK 12, 9, 0, 0  (approx. - confirm with printer)
+  Use  Symbol on dark, soft backgrounds
+
+Paper (paper)
+  HEX  #F8FAFC
+  RGB  248, 250, 252
+  CMYK 2, 1, 0, 1  (approx. - confirm with printer)
+  Use  Page background

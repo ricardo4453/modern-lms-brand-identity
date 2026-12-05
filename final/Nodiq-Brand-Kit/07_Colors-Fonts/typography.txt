@@ -1,0 +1,16 @@
+Nodiq — Typography
+========================================
+
+Logo wordmark
+  Plus Jakarta Sans ExtraBold (800), custom tracking, lowercase.
+  The dot of the "i" is replaced by the teal goal node from the symbol.
+  The wordmark is converted to outlines in every logo file: no font needed to use the logo.
+
+Brand typeface (website, app, documents)
+  Headings : Plus Jakarta Sans Bold / ExtraBold
+  Body     : Plus Jakarta Sans Medium / Regular
+  Fallback : Inter, Segoe UI, Arial, sans-serif
+
+License: SIL Open Font License 1.1 — free for commercial use.
+Download: https://fonts.google.com/specimen/Plus+Jakarta+Sans
+Font files are included in this folder.
